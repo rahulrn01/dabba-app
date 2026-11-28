@@ -19,7 +19,7 @@ Website: https://rahulrn01.github.io/bucketwise-app/ · All versions: [Releases]
 
 Updates install over the previous version, and your buckets stay because they're saved to your account.
 
-> **Early access:** sign-in is limited to invited Google accounts for now. If you see "Access blocked", ask the person who shared the app to add your Gmail.
+> **Signing in:** any Google account works. Google's sign-in screen shows a `supabase.co` address; that's the app's secure sign-in service.
 
 ## Privacy
 
