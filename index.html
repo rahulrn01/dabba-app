@@ -6,7 +6,8 @@
 <title>Bucketwise: give every rupee a bucket</title>
 <meta name="description" content="Bucketwise is a simple monthly budget app for Android. Give every rupee a bucket, log what you spend and see what's left for each day.">
 <meta name="theme-color" content="#F2F5F1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230E7C5A'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 23h34l-3.6 24a4 4 0 0 1-4 3.4H22.6a4 4 0 0 1-4-3.4z'/%3E%3Cpath d='M23.5 23a8.5 8.5 0 0 1 17 0'/%3E%3Cpath d='M26 35h12'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -26,8 +27,7 @@ a{color:var(--accent); font-weight:700}
 .wrap{max-width:1040px; margin:0 auto; padding:0 20px}
 header.top{display:flex; align-items:center; justify-content:space-between; padding:20px 0}
 .brand{display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); font-family:var(--f-display); font-size:20px; font-weight:700; letter-spacing:-.01em}
-.mark{width:36px; height:36px; border-radius:11px; background:var(--accent); display:grid; place-items:center; flex-shrink:0}
-.mark svg{width:20px; height:20px}
+.mark{width:36px; height:36px; border-radius:11px; display:block; flex-shrink:0}
 .top nav a{font-size:14px; color:var(--muted); text-decoration:none; font-weight:700}
 .top nav a:hover{color:var(--ink)}
 
@@ -90,7 +90,7 @@ footer a{color:var(--muted)}
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="brand" href="./"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16l-1.7 11.3a2 2 0 0 1-2 1.7H7.7a2 2 0 0 1-2-1.7z"/><path d="M8 8a4 4 0 0 1 8 0"/><path d="M9 13.5h6"/></svg></span>Bucketwise</a>
+    <a class="brand" href="./"><img class="mark" src="icon.svg" alt="" width="36" height="36">Bucketwise</a>
     <nav><a href="privacy.html">Privacy</a></nav>
   </header>
 
