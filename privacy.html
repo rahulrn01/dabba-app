@@ -5,37 +5,49 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dabba privacy policy</title>
 <meta name="description" content="How Dabba handles your data.">
-<meta name="theme-color" content="#F2F5F1">
+<meta name="theme-color" content="#F0F4EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D3D2E" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon.svg?v=3" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-512.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="anek-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{--bg:#F2F5F1; --surface:#FFFFFF; --ink:#14201A; --muted:#5A6A61; --line:#DDE3DB; --accent:#0E7C5A; color-scheme:light}
+@font-face{font-family:"Anek Latin"; src:url(anek-latin.woff2) format("woff2"); font-weight:100 800; font-display:swap}
+:root{
+  color-scheme:light dark;
+  --bg:#F0F4EE; --raised:#DEE8DF; --ink:#10261D; --muted:#475C52; --line:#D0DDD3; --link:#0B5A41;
+  --button:#FFC233; --button-light:#FFD465; --on-button:#10261D; --frame:#10261D;
+}
+@media (prefers-color-scheme:dark){ :root{
+  --bg:#0D3D2E; --raised:#1B4F3D; --ink:#F1F8F4; --muted:#ABCDBD; --line:#306B56; --link:#FFD05A; --frame:#06241A;
+} }
 *{box-sizing:border-box}
-body{margin:0; background:var(--bg); color:var(--ink); font-family:"Manrope","Segoe UI",system-ui,sans-serif; font-size:16px; line-height:1.65}
-.wrap{max-width:720px; margin:0 auto; padding:0 20px 64px}
-header{display:flex; align-items:center; justify-content:space-between; padding:20px 0 8px}
-.brand{display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); font-family:"Bricolage Grotesque","Segoe UI",sans-serif; font-size:20px; font-weight:700}
-.mark{width:36px; height:36px; border-radius:11px; display:block; flex-shrink:0}
-h1{font-family:"Bricolage Grotesque","Segoe UI",sans-serif; font-size:40px; letter-spacing:-.02em; line-height:1.1; margin:32px 0 6px}
-.updated{color:var(--muted); font-weight:600; margin:0 0 28px}
-h2{font-size:19px; margin:32px 0 8px}
-p, li{color:#2B3A32}
-ul{padding-left:22px}
-li{margin:6px 0}
-a{color:var(--accent); font-weight:700}
-.summary{background:var(--surface); border-radius:18px; padding:18px 20px; box-shadow:0 0 0 1px var(--line) inset}
-.summary ul{margin:6px 0 0}
-footer{margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:14px}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+body{margin:0; background:var(--bg); color:var(--ink); font-family:"Anek Latin","Segoe UI",system-ui,sans-serif; font-size:18px; font-weight:500; line-height:1.5}
+a{color:var(--link); font-weight:700; text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--link); outline-offset:3px; border-radius:6px}
+.wrap{max-width:1080px; margin:0 auto; padding:0 20px}
+header{display:flex; align-items:center; justify-content:space-between; padding:20px 0}
+.brand{display:flex; align-items:center; gap:10px; min-height:44px; text-decoration:none; color:var(--ink); font-size:22px; font-weight:800}
+.brand img{width:36px; height:36px; border-radius:11px; display:block}
+h1,h2,h3{margin:0; font-weight:800; letter-spacing:-.015em; text-wrap:balance}
+footer{margin-top:24px; padding:32px 0 48px; border-top:1px solid var(--line); color:var(--muted); font-size:16px; display:flex; gap:12px 24px; flex-wrap:wrap; justify-content:space-between}
 footer a{color:var(--muted)}
+footer span{display:flex; gap:20px; flex-wrap:wrap}
+.wrap{max-width:720px}
+h1{font-size:clamp(40px, 7vw, 56px); line-height:1.05; margin:32px 0 8px}
+.updated{color:var(--muted); margin:0 0 32px}
+h2{font-size:24px; line-height:1.2; margin:40px 0 8px}
+p{margin:0 0 12px} ul{margin:8px 0 12px; padding-left:22px} li{margin:8px 0}
+.summary{background:var(--raised); border-radius:20px; padding:20px 24px}
+.summary ul{margin-bottom:0}
+footer{margin-top:56px}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <a class="brand" href="./"><img class="mark" src="icon.svg?v=3" alt="" width="36" height="36">Dabba</a>
+    <a class="brand" href="./"><img src="icon.svg?v=3" alt="" width="36" height="36">Dabba</a>
   </header>
 
   <h1>Privacy policy</h1>
